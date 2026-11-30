@@ -5,7 +5,7 @@ const app=fs.readFileSync("app.js","utf8");
 const index=fs.readFileSync("index.html","utf8");
 const sw=fs.readFileSync("sw.js","utf8");
 const core=fs.readFileSync("study-core.js","utf8");
-const v100=fs.readFileSync("visual-v100.css","utf8");
+const v100=fs.readFileSync("visual-v101.css","utf8");
 
 assert.match(app,/function studyPack\(\)/);
 assert.match(app,/function practiceStudyPack\(packId\)/);
@@ -27,12 +27,12 @@ assert.doesNotMatch(app,/“/);
 assert.doesNotMatch(app,/— James Clear/);
 assert.doesNotMatch(app,/— Helen Hayes/);
 
-assert.ok(index.includes("visual-v100.css?v=100"));
+assert.ok(index.includes("visual-v101.css?v=101"));
 assert.ok(index.includes("visual-v80.css?v=80"));
 assert.ok(index.includes("app.js?v=77"));
 assert.ok(index.includes('theme-color" content="#176b5e"'));
-assert.ok(sw.includes("studysprint-shell-v108-v100"));
-assert.ok(sw.includes("visual-v100.css?v=100"));
+assert.ok(sw.includes("studysprint-shell-v109-v101"));
+assert.ok(sw.includes("visual-v101.css?v=101"));
 assert.ok(sw.includes("assets/study-hero.svg"));
 assert.ok(sw.includes("assets/plan-visual.svg"));
 assert.ok(sw.includes("assets/practice-visual.svg"));
@@ -59,4 +59,4 @@ assert.match(v100,/\.tutorgrid/);
 assert.match(v100,/\.review-pack-grid/);
 
 console.log("StudySprint product integration tests: PASS");
-console.log("StudySprint V100 visual integration tests: PASS");
+console.log("StudySprint V101 visual integration tests: PASS");

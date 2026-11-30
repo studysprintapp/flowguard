@@ -50,7 +50,7 @@ jobs:
           test -f visual-v78.css
           test -f visual-v79.css
           test -f visual-v80.css
-          test -f visual-v100.css
+          test -f visual-v101.css
           test -f marketing-v75.css
           test -f assets/adaptive-learning-system.svg
           test -f assets/study-hero.svg
@@ -71,8 +71,8 @@ jobs:
           grep -q "visual-v78.css?v=78" index.html
           grep -q "visual-v79.css?v=79" index.html
           grep -q "visual-v80.css?v=80" index.html
-          grep -q "visual-v100.css?v=100" index.html
-          grep -q "studysprint-shell-v108-v100" sw.js
+          grep -q "visual-v101.css?v=101" index.html
+          grep -q "studysprint-shell-v109-v101" sw.js
 
   deploy:
     needs: validate

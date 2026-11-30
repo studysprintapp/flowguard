@@ -29,7 +29,7 @@ assert.doesNotMatch(app,/— Helen Hayes/);
 
 assert.ok(index.includes("visual-v101.css?v=101"));
 assert.ok(index.includes("visual-v80.css?v=80"));
-assert.ok(index.includes("app.js?v=77"));
+assert.ok(index.includes("app.js?v=101"));
 assert.ok(index.includes('theme-color" content="#176b5e"'));
 assert.ok(sw.includes("studysprint-shell-v109-v101"));
 assert.ok(sw.includes("visual-v101.css?v=101"));
